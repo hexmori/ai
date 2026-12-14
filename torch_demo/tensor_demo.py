@@ -1,0 +1,15 @@
+import torch
+
+a = torch.randn(3, 4)
+print(a.shape)
+print(a)
+print("==================")
+b = torch.randn(4, 10)
+print(b.shape)
+print(b)
+print("==================")
+print(a.shape[0])
+print(a.shape[1])
+print(b.shape[0])
+print(b.shape[1])
+print(a.t().shape)
