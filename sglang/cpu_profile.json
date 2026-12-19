@@ -1,0 +1,2813 @@
+ {
+    "schemaVersion": 1,
+    "deviceProperties": [],
+    
+      "record_shapes": 1,
+      "host_name": "Yang",
+      "trace_id": "CF28C0860B0540229DFEE1609BB1CA3A",
+      "with_stack": 1,
+    "displayTimeUnit": "ms",
+    "baseTimeNanoseconds": 1790857026000000000,
+    "traceEvents": [
+    
+  {
+    "ph": "M",
+    "name": "thread_name",
+    "ts": 3327964565224.400,
+    "pid": 16272,
+    "tid": 6800,
+    "args": {
+      "name": "thread 6800 ()"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "thread_sort_index",
+    "ts": 3327964565224.400,
+    "pid": 16272,
+    "tid": 6800,
+    "args": {
+      "sort_index": 6800
+    }
+  },
+  {
+    "ph": "M",
+    "name": "thread_name",
+    "ts": 3327964565224.400,
+    "pid": 16272,
+    "tid": 6800,
+    "args": {
+      "name": "thread 6800 ()"
+    }
+  },
+  {
+    "ph": "M",
+    "name": "thread_sort_index",
+    "ts": 3327964565224.400,
+    "pid": 16272,
+    "tid": 6800,
+    "args": {
+      "sort_index": 6800
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "user_annotation",
+    "name": "scheduler.run_batch",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567728.894,
+    "dur": 72890.313
+    ,
+    "args": {
+      "External id": 1,"Record function id": 0, "Ev Idx": 0
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::randn",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567875.494,
+    "dur": 3942.401
+    ,
+    "args": {
+      "External id": 2,"Record function id": 0, "Input type": ["ScalarList", "", "", "", "Scalar"], "Ev Idx": 1, "Input Dims": [[], [], [], [], []], "Input Strides": [[], [], [], [], []], "Concrete Inputs": ["[1000, 1000]", "", "", "", "False"]
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::empty",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567915.194,
+    "dur": 109.100
+    ,
+    "args": {
+      "External id": 3,"Record function id": 0, "Input type": ["ScalarList", "", "", "", "Scalar", ""], "Ev Idx": 2, "Input Dims": [[], [], [], [], [], []], "Input Strides": [[], [], [], [], [], []], "Concrete Inputs": ["[1000, 1000]", "", "", "", "False", ""]
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::normal_",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964568061.594,
+    "dur": 3753.101
+    ,
+    "args": {
+      "External id": 4,"Record function id": 0, "Input type": ["float", "Scalar", "Scalar", ""], "Ev Idx": 3, "Input Dims": [[1000, 1000], [], [], []], "Input Strides": [[1000, 1], [], [], []], "Concrete Inputs": ["", "0.", "1.", ""]
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::randn",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964571848.095,
+    "dur": 4288.300
+    ,
+    "args": {
+      "External id": 5,"Record function id": 0, "Input type": ["ScalarList", "", "", "", "Scalar"], "Ev Idx": 4, "Input Dims": [[], [], [], [], []], "Input Strides": [[], [], [], [], []], "Concrete Inputs": ["[1000, 1000]", "", "", "", "False"]
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::empty",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964571851.095,
+    "dur": 10.300
+    ,
+    "args": {
+      "External id": 6,"Record function id": 0, "Input type": ["ScalarList", "", "", "", "Scalar", ""], "Ev Idx": 5, "Input Dims": [[], [], [], [], [], []], "Input Strides": [[], [], [], [], [], []], "Concrete Inputs": ["[1000, 1000]", "", "", "", "False", ""]
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::normal_",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964571864.095,
+    "dur": 4264.400
+    ,
+    "args": {
+      "External id": 7,"Record function id": 0, "Input type": ["float", "Scalar", "Scalar", ""], "Ev Idx": 6, "Input Dims": [[1000, 1000], [], [], []], "Input Strides": [[1000, 1], [], [], []], "Concrete Inputs": ["", "0.", "1.", ""]
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::matmul",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964576252.795,
+    "dur": 64174.212
+    ,
+    "args": {
+      "External id": 8,"Record function id": 0, "Sequence number": 0, "Input type": ["float", "float"], "Ev Idx": 7, "Input Dims": [[1000, 1000], [1000, 1000]], "Input Strides": [[1000, 1], [1000, 1]], "Concrete Inputs": ["", ""], "Fwd thread id": 0
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::mm",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964576284.395,
+    "dur": 64133.912
+    ,
+    "args": {
+      "External id": 9,"Record function id": 0, "Sequence number": 0, "Input type": ["float", "float"], "Ev Idx": 8, "Input Dims": [[1000, 1000], [1000, 1000]], "Input Strides": [[1000, 1], [1000, 1]], "Concrete Inputs": ["", ""], "Fwd thread id": 0
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::resolve_conj",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964576365.795,
+    "dur": 7.600
+    ,
+    "args": {
+      "External id": 10,"Record function id": 0, "Input type": ["float"], "Ev Idx": 9, "Input Dims": [[1000, 1000]], "Input Strides": [[1000, 1]], "Concrete Inputs": [""]
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::resolve_conj",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964576374.695,
+    "dur": 0.100
+    ,
+    "args": {
+      "External id": 11,"Record function id": 0, "Input type": ["float"], "Ev Idx": 10, "Input Dims": [[1000, 1000]], "Input Strides": [[1000, 1]], "Concrete Inputs": [""]
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "cpu_op",
+    "name": "aten::resolve_conj",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964576375.695,
+    "dur": 0.100
+    ,
+    "args": {
+      "External id": 12,"Record function id": 0, "Input type": ["float"], "Ev Idx": 11, "Input Dims": [[1000, 1000]], "Input Strides": [[1000, 1]], "Concrete Inputs": [""]
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "user_annotation",
+    "name": "scheduler.process_batch_result",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964640681.307,
+    "dur": 500654.586
+    ,
+    "args": {
+      "External id": 13,"Record function id": 0, "Ev Idx": 12
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch_profile.py(4): <module>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964565102.194,
+    "dur": 576340.306
+    ,
+    "args": {
+      "CallFrom": "torch_profile.py:4", "Ev Idx": 13, "Python id": 1
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/profiler/profiler.py(1411): __enter__",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964565103.394,
+    "dur": 2273.200
+    ,
+    "args": {
+      "CallFrom": "torch_profile.py:4", "Ev Idx": 14, "Python id": 2, "Python parent id": 1
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/profiler/profiler.py(1421): start",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964565105.094,
+    "dur": 2271.200
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:1411", "Ev Idx": 15, "Python id": 3, "Python parent id": 2
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/profiler/profiler.py(1555): _transit_action",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964565105.894,
+    "dur": 2269.400
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:1421", "Ev Idx": 16, "Python id": 4, "Python parent id": 3
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/profiler/profiler.py(577): start_trace",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964565108.394,
+    "dur": 2266.000
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:1555", "Ev Idx": 17, "Python id": 5, "Python parent id": 4
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/autograd/profiler.py(423): _start_trace",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964565109.794,
+    "dur": 2203.500
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:577", "Ev Idx": 18, "Python id": 6, "Python parent id": 5
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function perf_counter_ns>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567299.194,
+    "dur": 9.400
+    ,
+    "args": {
+      "CallFrom": "torch/autograd/profiler.py:424", "Ev Idx": 19, "Python id": 7, "Python parent id": 6
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/profiler/profiler.py(843): add_metadata_json",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567322.794,
+    "dur": 11.800
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:586", "Ev Idx": 20, "Python id": 8, "Python parent id": 5
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method _add_metadata_json of pybind11_builtins.pybind11_detail_function_record_v1_msvc_md_mscver19 object at 0x00000231330B0CF0>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567330.894,
+    "dur": 3.400
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:849", "Ev Idx": 21, "Python id": 9, "Python parent id": 8
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/profiler/profiler.py(843): add_metadata_json",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567335.894,
+    "dur": 2.200
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:588", "Ev Idx": 22, "Python id": 10, "Python parent id": 5
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method _add_metadata_json of pybind11_builtins.pybind11_detail_function_record_v1_msvc_md_mscver19 object at 0x00000231330B0CF0>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567337.594,
+    "dur": 0.500
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:849", "Ev Idx": 23, "Python id": 11, "Python parent id": 10
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method kineto_available of pybind11_builtins.pybind11_detail_function_record_v1_msvc_md_mscver19 object at 0x00000231330B0D30>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567341.194,
+    "dur": 0.700
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:594", "Ev Idx": 24, "Python id": 12, "Python parent id": 5
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/profiler/profiler.py(859): _get_distributed_info",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567346.094,
+    "dur": 16.100
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:595", "Ev Idx": 25, "Python id": 13, "Python parent id": 5
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/distributed/__init__.py(18): is_available",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567350.894,
+    "dur": 4.300
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:862", "Ev Idx": 26, "Python id": 14, "Python parent id": 13
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function hasattr>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567353.894,
+    "dur": 1.200
+    ,
+    "args": {
+      "CallFrom": "torch/distributed/__init__.py:29", "Ev Idx": 27, "Python id": 15, "Python parent id": 14
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/distributed/distributed_c10d.py(2117): is_initialized",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567356.794,
+    "dur": 5.300
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:862", "Ev Idx": 28, "Python id": 16, "Python parent id": 13
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/distributed/distributed_c10d.py(1533): WORLD",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567359.994,
+    "dur": 1.800
+    ,
+    "args": {
+      "CallFrom": "torch/distributed/distributed_c10d.py:2119", "Ev Idx": 29, "Python id": 17, "Python parent id": 16
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/distributed/distributed_c10d.py(1391): default_pg",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567361.394,
+    "dur": 0.300
+    ,
+    "args": {
+      "CallFrom": "torch/distributed/distributed_c10d.py:1535", "Ev Idx": 30, "Python id": 18, "Python parent id": 17
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function hasattr>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567364.394,
+    "dur": 0.500
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:602", "Ev Idx": 31, "Python id": 19, "Python parent id": 5
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function getattr>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567368.794,
+    "dur": 0.400
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:605", "Ev Idx": 32, "Python id": 20, "Python parent id": 5
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method items of dict object at 0x0000023135DFCF40>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567373.094,
+    "dur": 0.400
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:620", "Ev Idx": 33, "Python id": 21, "Python parent id": 5
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/autograd/profiler.py(927): __init__",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567381.894,
+    "dur": 174.700
+    ,
+    "args": {
+      "CallFrom": "torch_profile.py:13", "Ev Idx": 34, "Python id": 22, "Python parent id": 1
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(392): inner",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567386.794,
+    "dur": 167.500
+    ,
+    "args": {
+      "CallFrom": "torch/autograd/profiler.py:936", "Ev Idx": 35, "Python id": 23, "Python parent id": 22
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(515): __getitem__",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567390.294,
+    "dur": 163.500
+    ,
+    "args": {
+      "CallFrom": "typing.py:395", "Ev Idx": 36, "Python id": 24, "Python parent id": 23
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(747): Optional",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567394.694,
+    "dur": 159.000
+    ,
+    "args": {
+      "CallFrom": "typing.py:517", "Ev Idx": 37, "Python id": 25, "Python parent id": 24
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(494): __repr__",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567396.894,
+    "dur": 0.400
+    ,
+    "args": {
+      "CallFrom": "typing.py:750", "Ev Idx": 38, "Python id": 26, "Python parent id": 25
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(175): _type_check",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567400.094,
+    "dur": 50.900
+    ,
+    "args": {
+      "CallFrom": "typing.py:750", "Ev Idx": 39, "Python id": 27, "Python parent id": 25
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(166): _type_convert",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567403.094,
+    "dur": 35.800
+    ,
+    "args": {
+      "CallFrom": "typing.py:193", "Ev Idx": 40, "Python id": 28, "Python parent id": 27
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function isinstance>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567404.094,
+    "dur": 0.200
+    ,
+    "args": {
+      "CallFrom": "typing.py:170", "Ev Idx": 41, "Python id": 29, "Python parent id": 28
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(892): __init__",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567407.194,
+    "dur": 31.200
+    ,
+    "args": {
+      "CallFrom": "typing.py:171", "Ev Idx": 42, "Python id": 30, "Python parent id": 28
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function isinstance>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567408.694,
+    "dur": 0.100
+    ,
+    "args": {
+      "CallFrom": "typing.py:893", "Ev Idx": 43, "Python id": 31, "Python parent id": 30
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method startswith of str object at 0x00000231330D0A80>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567410.294,
+    "dur": 0.600
+    ,
+    "args": {
+      "CallFrom": "typing.py:899", "Ev Idx": 44, "Python id": 32, "Python parent id": 30
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function compile>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567412.394,
+    "dur": 25.600
+    ,
+    "args": {
+      "CallFrom": "typing.py:904", "Ev Idx": 45, "Python id": 33, "Python parent id": 30
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function isinstance>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567439.994,
+    "dur": 0.400
+    ,
+    "args": {
+      "CallFrom": "typing.py:194", "Ev Idx": 46, "Python id": 34, "Python parent id": 27
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(962): __eq__",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567442.594,
+    "dur": 0.900
+    ,
+    "args": {
+      "CallFrom": "typing.py:197", "Ev Idx": 47, "Python id": 35, "Python parent id": 27
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function isinstance>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567443.094,
+    "dur": 0.300
+    ,
+    "args": {
+      "CallFrom": "typing.py:963", "Ev Idx": 48, "Python id": 36, "Python parent id": 35
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(962): __eq__",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567444.094,
+    "dur": 0.500
+    ,
+    "args": {
+      "CallFrom": "typing.py:197", "Ev Idx": 49, "Python id": 37, "Python parent id": 27
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function isinstance>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567444.194,
+    "dur": 0.300
+    ,
+    "args": {
+      "CallFrom": "typing.py:963", "Ev Idx": 50, "Python id": 38, "Python parent id": 37
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(962): __eq__",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567444.994,
+    "dur": 0.300
+    ,
+    "args": {
+      "CallFrom": "typing.py:197", "Ev Idx": 51, "Python id": 39, "Python parent id": 27
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function isinstance>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567445.094,
+    "dur": 0.100
+    ,
+    "args": {
+      "CallFrom": "typing.py:963", "Ev Idx": 52, "Python id": 40, "Python parent id": 39
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(962): __eq__",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567445.594,
+    "dur": 0.300
+    ,
+    "args": {
+      "CallFrom": "typing.py:197", "Ev Idx": 53, "Python id": 41, "Python parent id": 27
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function isinstance>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567445.694,
+    "dur": 0.200
+    ,
+    "args": {
+      "CallFrom": "typing.py:963", "Ev Idx": 54, "Python id": 42, "Python parent id": 41
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(962): __eq__",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567446.294,
+    "dur": 0.300
+    ,
+    "args": {
+      "CallFrom": "typing.py:197", "Ev Idx": 55, "Python id": 43, "Python parent id": 27
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function isinstance>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567446.394,
+    "dur": 0.100
+    ,
+    "args": {
+      "CallFrom": "typing.py:963", "Ev Idx": 56, "Python id": 44, "Python parent id": 43
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(962): __eq__",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567446.994,
+    "dur": 0.200
+    ,
+    "args": {
+      "CallFrom": "typing.py:197", "Ev Idx": 57, "Python id": 45, "Python parent id": 27
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function isinstance>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567447.094,
+    "dur": 0.100
+    ,
+    "args": {
+      "CallFrom": "typing.py:963", "Ev Idx": 58, "Python id": 46, "Python parent id": 45
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function isinstance>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567448.194,
+    "dur": 0.200
+    ,
+    "args": {
+      "CallFrom": "typing.py:201", "Ev Idx": 59, "Python id": 47, "Python parent id": 27
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(962): __eq__",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567449.194,
+    "dur": 0.400
+    ,
+    "args": {
+      "CallFrom": "typing.py:201", "Ev Idx": 60, "Python id": 48, "Python parent id": 27
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function isinstance>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567449.294,
+    "dur": 0.200
+    ,
+    "args": {
+      "CallFrom": "typing.py:963", "Ev Idx": 61, "Python id": 49, "Python parent id": 48
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(962): __eq__",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567450.094,
+    "dur": 0.400
+    ,
+    "args": {
+      "CallFrom": "typing.py:201", "Ev Idx": 62, "Python id": 50, "Python parent id": 27
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function isinstance>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567450.294,
+    "dur": 0.200
+    ,
+    "args": {
+      "CallFrom": "typing.py:963", "Ev Idx": 63, "Python id": 51, "Python parent id": 50
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(392): inner",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567452.494,
+    "dur": 100.900
+    ,
+    "args": {
+      "CallFrom": "typing.py:751", "Ev Idx": 64, "Python id": 52, "Python parent id": 25
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(971): __hash__",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567453.794,
+    "dur": 1.500
+    ,
+    "args": {
+      "CallFrom": "typing.py:395", "Ev Idx": 65, "Python id": 53, "Python parent id": 52
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function hash>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567454.794,
+    "dur": 0.400
+    ,
+    "args": {
+      "CallFrom": "typing.py:972", "Ev Idx": 66, "Python id": 54, "Python parent id": 53
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(515): __getitem__",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567456.094,
+    "dur": 95.500
+    ,
+    "args": {
+      "CallFrom": "typing.py:395", "Ev Idx": 67, "Python id": 55, "Python parent id": 52
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(694): Union",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567458.194,
+    "dur": 93.200
+    ,
+    "args": {
+      "CallFrom": "typing.py:517", "Ev Idx": 68, "Python id": 56, "Python parent id": 55
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function isinstance>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567458.894,
+    "dur": 0.200
+    ,
+    "args": {
+      "CallFrom": "typing.py:727", "Ev Idx": 69, "Python id": 57, "Python parent id": 56
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(730): <genexpr>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567462.094,
+    "dur": 9.100
+    ,
+    "args": {
+      "CallFrom": "typing.py:730", "Ev Idx": 70, "Python id": 58, "Python parent id": 56
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(175): _type_check",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567462.894,
+    "dur": 8.100
+    ,
+    "args": {
+      "CallFrom": "typing.py:730", "Ev Idx": 71, "Python id": 59, "Python parent id": 58
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(166): _type_convert",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567463.794,
+    "dur": 0.500
+    ,
+    "args": {
+      "CallFrom": "typing.py:193", "Ev Idx": 72, "Python id": 60, "Python parent id": 59
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function isinstance>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567464.094,
+    "dur": 0.100
+    ,
+    "args": {
+      "CallFrom": "typing.py:170", "Ev Idx": 73, "Python id": 61, "Python parent id": 60
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function isinstance>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567464.694,
+    "dur": 0.100
+    ,
+    "args": {
+      "CallFrom": "typing.py:194", "Ev Idx": 74, "Python id": 62, "Python parent id": 59
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(962): __eq__",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567465.294,
+    "dur": 0.400
+    ,
+    "args": {
+      "CallFrom": "typing.py:197", "Ev Idx": 75, "Python id": 63, "Python parent id": 59
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function isinstance>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567465.494,
+    "dur": 0.100
+    ,
+    "args": {
+      "CallFrom": "typing.py:963", "Ev Idx": 76, "Python id": 64, "Python parent id": 63
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(962): __eq__",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567465.994,
+    "dur": 0.300
+    ,
+    "args": {
+      "CallFrom": "typing.py:197", "Ev Idx": 77, "Python id": 65, "Python parent id": 59
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function isinstance>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567466.094,
+    "dur": 0.100
+    ,
+    "args": {
+      "CallFrom": "typing.py:963", "Ev Idx": 78, "Python id": 66, "Python parent id": 65
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(962): __eq__",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567466.594,
+    "dur": 0.200
+    ,
+    "args": {
+      "CallFrom": "typing.py:197", "Ev Idx": 79, "Python id": 67, "Python parent id": 59
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function isinstance>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567466.694,
+    "dur": 0.100
+    ,
+    "args": {
+      "CallFrom": "typing.py:963", "Ev Idx": 80, "Python id": 68, "Python parent id": 67
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(962): __eq__",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567467.194,
+    "dur": 0.200
+    ,
+    "args": {
+      "CallFrom": "typing.py:197", "Ev Idx": 81, "Python id": 69, "Python parent id": 59
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function isinstance>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567467.294,
+    "dur": 0.100
+    ,
+    "args": {
+      "CallFrom": "typing.py:963", "Ev Idx": 82, "Python id": 70, "Python parent id": 69
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(962): __eq__",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567467.694,
+    "dur": 0.300
+    ,
+    "args": {
+      "CallFrom": "typing.py:197", "Ev Idx": 83, "Python id": 71, "Python parent id": 59
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function isinstance>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567467.794,
+    "dur": 0.100
+    ,
+    "args": {
+      "CallFrom": "typing.py:963", "Ev Idx": 84, "Python id": 72, "Python parent id": 71
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(962): __eq__",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567468.394,
+    "dur": 0.200
+    ,
+    "args": {
+      "CallFrom": "typing.py:197", "Ev Idx": 85, "Python id": 73, "Python parent id": 59
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function isinstance>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567468.494,
+    "dur": 0.100
+    ,
+    "args": {
+      "CallFrom": "typing.py:963", "Ev Idx": 86, "Python id": 74, "Python parent id": 73
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function isinstance>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567468.994,
+    "dur": 0.200
+    ,
+    "args": {
+      "CallFrom": "typing.py:201", "Ev Idx": 87, "Python id": 75, "Python parent id": 59
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(962): __eq__",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567469.694,
+    "dur": 0.300
+    ,
+    "args": {
+      "CallFrom": "typing.py:201", "Ev Idx": 88, "Python id": 76, "Python parent id": 59
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function isinstance>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567469.794,
+    "dur": 0.100
+    ,
+    "args": {
+      "CallFrom": "typing.py:963", "Ev Idx": 89, "Python id": 77, "Python parent id": 76
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(962): __eq__",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567470.494,
+    "dur": 0.300
+    ,
+    "args": {
+      "CallFrom": "typing.py:201", "Ev Idx": 90, "Python id": 78, "Python parent id": 59
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function isinstance>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567470.594,
+    "dur": 0.100
+    ,
+    "args": {
+      "CallFrom": "typing.py:963", "Ev Idx": 91, "Python id": 79, "Python parent id": 78
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(730): <genexpr>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567471.594,
+    "dur": 3.200
+    ,
+    "args": {
+      "CallFrom": "typing.py:730", "Ev Idx": 92, "Python id": 80, "Python parent id": 56
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(175): _type_check",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567471.994,
+    "dur": 2.700
+    ,
+    "args": {
+      "CallFrom": "typing.py:730", "Ev Idx": 93, "Python id": 81, "Python parent id": 80
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(166): _type_convert",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567472.594,
+    "dur": 0.500
+    ,
+    "args": {
+      "CallFrom": "typing.py:193", "Ev Idx": 94, "Python id": 82, "Python parent id": 81
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function isinstance>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567472.794,
+    "dur": 0.200
+    ,
+    "args": {
+      "CallFrom": "typing.py:170", "Ev Idx": 95, "Python id": 83, "Python parent id": 82
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function isinstance>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567473.494,
+    "dur": 0.100
+    ,
+    "args": {
+      "CallFrom": "typing.py:194", "Ev Idx": 96, "Python id": 84, "Python parent id": 81
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function isinstance>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567474.094,
+    "dur": 0.200
+    ,
+    "args": {
+      "CallFrom": "typing.py:201", "Ev Idx": 97, "Python id": 85, "Python parent id": 81
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(730): <genexpr>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567475.094,
+    "dur": 0.100
+    ,
+    "args": {
+      "CallFrom": "typing.py:730", "Ev Idx": 98, "Python id": 86, "Python parent id": 56
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(345): _remove_dups_flatten",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567477.994,
+    "dur": 13.000
+    ,
+    "args": {
+      "CallFrom": "typing.py:731", "Ev Idx": 99, "Python id": 87, "Python parent id": 56
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function isinstance>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567480.294,
+    "dur": 0.200
+    ,
+    "args": {
+      "CallFrom": "typing.py:353", "Ev Idx": 100, "Python id": 88, "Python parent id": 87
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method append of list object at 0x0000023136E85CC0>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567482.394,
+    "dur": 0.300
+    ,
+    "args": {
+      "CallFrom": "typing.py:356", "Ev Idx": 101, "Python id": 89, "Python parent id": 87
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function isinstance>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567483.094,
+    "dur": 0.200
+    ,
+    "args": {
+      "CallFrom": "typing.py:353", "Ev Idx": 102, "Python id": 90, "Python parent id": 87
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method append of list object at 0x0000023136E85CC0>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567483.594,
+    "dur": 0.100
+    ,
+    "args": {
+      "CallFrom": "typing.py:356", "Ev Idx": 103, "Python id": 91, "Python parent id": 87
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(317): _deduplicate",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567485.694,
+    "dur": 4.600
+    ,
+    "args": {
+      "CallFrom": "typing.py:358", "Ev Idx": 104, "Python id": 92, "Python parent id": 87
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method fromkeys of type object at 0x00007FF9E6CC6430>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567488.194,
+    "dur": 2.000
+    ,
+    "args": {
+      "CallFrom": "typing.py:320", "Ev Idx": 105, "Python id": 93, "Python parent id": 92
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(971): __hash__",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567489.094,
+    "dur": 0.600
+    ,
+    "args": {
+      "CallFrom": "typing.py:320", "Ev Idx": 106, "Python id": 94, "Python parent id": 93
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function hash>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567489.394,
+    "dur": 0.100
+    ,
+    "args": {
+      "CallFrom": "typing.py:972", "Ev Idx": 107, "Python id": 95, "Python parent id": 94
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function len>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567492.194,
+    "dur": 0.200
+    ,
+    "args": {
+      "CallFrom": "typing.py:732", "Ev Idx": 108, "Python id": 96, "Python parent id": 56
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function len>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567495.594,
+    "dur": 0.100
+    ,
+    "args": {
+      "CallFrom": "typing.py:734", "Ev Idx": 109, "Python id": 97, "Python parent id": 56
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(962): __eq__",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567496.594,
+    "dur": 0.400
+    ,
+    "args": {
+      "CallFrom": "typing.py:734", "Ev Idx": 110, "Python id": 98, "Python parent id": 56
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function isinstance>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567496.794,
+    "dur": 0.100
+    ,
+    "args": {
+      "CallFrom": "typing.py:963", "Ev Idx": 111, "Python id": 99, "Python parent id": 98
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(1269): __init__",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567501.594,
+    "dur": 49.200
+    ,
+    "args": {
+      "CallFrom": "typing.py:735", "Ev Idx": 112, "Python id": 100, "Python parent id": 56
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(1174): __init__",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567503.794,
+    "dur": 13.400
+    ,
+    "args": {
+      "CallFrom": "typing.py:1270", "Ev Idx": 113, "Python id": 101, "Python parent id": 100
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(1215): __setattr__",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567505.294,
+    "dur": 4.000
+    ,
+    "args": {
+      "CallFrom": "typing.py:1175", "Ev Idx": 114, "Python id": 102, "Python parent id": 101
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(1161): _is_dunder",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567506.394,
+    "dur": 1.200
+    ,
+    "args": {
+      "CallFrom": "typing.py:1216", "Ev Idx": 115, "Python id": 103, "Python parent id": 102
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method startswith of str object at 0x00000231330D0A80>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567506.994,
+    "dur": 0.400
+    ,
+    "args": {
+      "CallFrom": "typing.py:1162", "Ev Idx": 116, "Python id": 104, "Python parent id": 103
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(1215): __setattr__",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567510.194,
+    "dur": 1.200
+    ,
+    "args": {
+      "CallFrom": "typing.py:1176", "Ev Idx": 117, "Python id": 105, "Python parent id": 101
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(1161): _is_dunder",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567510.494,
+    "dur": 0.500
+    ,
+    "args": {
+      "CallFrom": "typing.py:1216", "Ev Idx": 118, "Python id": 106, "Python parent id": 105
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method startswith of str object at 0x00000231330D0A80>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567510.694,
+    "dur": 0.200
+    ,
+    "args": {
+      "CallFrom": "typing.py:1162", "Ev Idx": 119, "Python id": 107, "Python parent id": 106
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(1215): __setattr__",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567512.094,
+    "dur": 2.800
+    ,
+    "args": {
+      "CallFrom": "typing.py:1177", "Ev Idx": 120, "Python id": 108, "Python parent id": 101
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(1161): _is_dunder",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567512.294,
+    "dur": 1.900
+    ,
+    "args": {
+      "CallFrom": "typing.py:1216", "Ev Idx": 121, "Python id": 109, "Python parent id": 108
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method startswith of str object at 0x00000231330D0A80>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567512.494,
+    "dur": 0.200
+    ,
+    "args": {
+      "CallFrom": "typing.py:1162", "Ev Idx": 122, "Python id": 110, "Python parent id": 109
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method endswith of str object at 0x00007FF9E6DF5748>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567513.694,
+    "dur": 0.400
+    ,
+    "args": {
+      "CallFrom": "typing.py:1162", "Ev Idx": 123, "Python id": 111, "Python parent id": 109
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(1215): __setattr__",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567515.594,
+    "dur": 1.400
+    ,
+    "args": {
+      "CallFrom": "typing.py:1178", "Ev Idx": 124, "Python id": 112, "Python parent id": 101
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(1161): _is_dunder",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567515.794,
+    "dur": 0.800
+    ,
+    "args": {
+      "CallFrom": "typing.py:1216", "Ev Idx": 125, "Python id": 113, "Python parent id": 112
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method startswith of str object at 0x00000231330D0A80>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567515.994,
+    "dur": 0.200
+    ,
+    "args": {
+      "CallFrom": "typing.py:1162", "Ev Idx": 126, "Python id": 114, "Python parent id": 113
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method endswith of str object at 0x00007FF9E6DF5748>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567516.294,
+    "dur": 0.200
+    ,
+    "args": {
+      "CallFrom": "typing.py:1162", "Ev Idx": 127, "Python id": 115, "Python parent id": 113
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function isinstance>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567517.794,
+    "dur": 0.100
+    ,
+    "args": {
+      "CallFrom": "typing.py:1271", "Ev Idx": 128, "Python id": 116, "Python parent id": 100
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(1273): <genexpr>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567519.794,
+    "dur": 0.400
+    ,
+    "args": {
+      "CallFrom": "typing.py:1273", "Ev Idx": 129, "Python id": 117, "Python parent id": 100
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(1273): <genexpr>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567520.594,
+    "dur": 0.200
+    ,
+    "args": {
+      "CallFrom": "typing.py:1273", "Ev Idx": 130, "Python id": 118, "Python parent id": 100
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(1273): <genexpr>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567521.094,
+    "dur": 0.100
+    ,
+    "args": {
+      "CallFrom": "typing.py:1273", "Ev Idx": 131, "Python id": 119, "Python parent id": 100
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(1215): __setattr__",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567522.094,
+    "dur": 1.500
+    ,
+    "args": {
+      "CallFrom": "typing.py:1273", "Ev Idx": 132, "Python id": 120, "Python parent id": 100
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(1161): _is_dunder",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567522.294,
+    "dur": 0.800
+    ,
+    "args": {
+      "CallFrom": "typing.py:1216", "Ev Idx": 133, "Python id": 121, "Python parent id": 120
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method startswith of str object at 0x00000231330D0A80>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567522.494,
+    "dur": 0.200
+    ,
+    "args": {
+      "CallFrom": "typing.py:1162", "Ev Idx": 134, "Python id": 122, "Python parent id": 121
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method endswith of str object at 0x00007FF9E6DF5748>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567522.794,
+    "dur": 0.200
+    ,
+    "args": {
+      "CallFrom": "typing.py:1162", "Ev Idx": 135, "Python id": 123, "Python parent id": 121
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing_extensions.py(3366): _collect_parameters",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567526.894,
+    "dur": 21.200
+    ,
+    "args": {
+      "CallFrom": "typing.py:1275", "Ev Idx": 136, "Python id": 124, "Python parent id": 100
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing_extensions.py(3281): _has_generic_or_protocol_as_origin",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567528.794,
+    "dur": 6.300
+    ,
+    "args": {
+      "CallFrom": "typing_extensions.py:3378", "Ev Idx": 137, "Python id": 125, "Python parent id": 124
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function _getframe>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567530.194,
+    "dur": 0.400
+    ,
+    "args": {
+      "CallFrom": "typing_extensions.py:3283", "Ev Idx": 138, "Python id": 126, "Python parent id": 125
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method get of dict object at 0x000002312C84BC40>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567532.394,
+    "dur": 0.300
+    ,
+    "args": {
+      "CallFrom": "typing_extensions.py:3292", "Ev Idx": 139, "Python id": 127, "Python parent id": 125
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method get of dict object at 0x000002312C84BC40>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567534.394,
+    "dur": 0.200
+    ,
+    "args": {
+      "CallFrom": "typing_extensions.py:3294", "Ev Idx": 140, "Python id": 128, "Python parent id": 125
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function isinstance>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567535.894,
+    "dur": 0.200
+    ,
+    "args": {
+      "CallFrom": "typing_extensions.py:3385", "Ev Idx": 141, "Python id": 129, "Python parent id": 124
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function isinstance>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567536.594,
+    "dur": 0.100
+    ,
+    "args": {
+      "CallFrom": "typing_extensions.py:3388", "Ev Idx": 142, "Python id": 130, "Python parent id": 124
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function hasattr>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567537.494,
+    "dur": 0.300
+    ,
+    "args": {
+      "CallFrom": "typing_extensions.py:3395", "Ev Idx": 143, "Python id": 131, "Python parent id": 124
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing_extensions.py(3303): _is_unpacked_typevartuple",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567540.194,
+    "dur": 5.700
+    ,
+    "args": {
+      "CallFrom": "typing_extensions.py:3414", "Ev Idx": 144, "Python id": 132, "Python parent id": 124
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(2344): get_origin",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567541.794,
+    "dur": 3.900
+    ,
+    "args": {
+      "CallFrom": "typing_extensions.py:3304", "Ev Idx": 145, "Python id": 133, "Python parent id": 132
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function isinstance>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567542.494,
+    "dur": 0.100
+    ,
+    "args": {
+      "CallFrom": "typing.py:2362", "Ev Idx": 146, "Python id": 134, "Python parent id": 133
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function isinstance>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567543.294,
+    "dur": 0.300
+    ,
+    "args": {
+      "CallFrom": "typing.py:2364", "Ev Idx": 147, "Python id": 135, "Python parent id": 133
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function isinstance>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567545.394,
+    "dur": 0.200
+    ,
+    "args": {
+      "CallFrom": "typing.py:2369", "Ev Idx": 148, "Python id": 136, "Python parent id": 133
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function getattr>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567546.994,
+    "dur": 0.200
+    ,
+    "args": {
+      "CallFrom": "typing_extensions.py:3416", "Ev Idx": 149, "Python id": 137, "Python parent id": 124
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function isinstance>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567547.594,
+    "dur": 0.100
+    ,
+    "args": {
+      "CallFrom": "typing_extensions.py:3385", "Ev Idx": 150, "Python id": 138, "Python parent id": 124
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(1215): __setattr__",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567548.694,
+    "dur": 1.900
+    ,
+    "args": {
+      "CallFrom": "typing.py:1275", "Ev Idx": 151, "Python id": 139, "Python parent id": 100
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(1161): _is_dunder",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567548.994,
+    "dur": 0.900
+    ,
+    "args": {
+      "CallFrom": "typing.py:1216", "Ev Idx": 152, "Python id": 140, "Python parent id": 139
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method startswith of str object at 0x00000231330D0A80>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567549.194,
+    "dur": 0.200
+    ,
+    "args": {
+      "CallFrom": "typing.py:1162", "Ev Idx": 153, "Python id": 141, "Python parent id": 140
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method endswith of str object at 0x00007FF9E6DF5748>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567549.594,
+    "dur": 0.200
+    ,
+    "args": {
+      "CallFrom": "typing.py:1162", "Ev Idx": 154, "Python id": 142, "Python parent id": 140
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/jit/__init__.py(129): annotate",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567555.894,
+    "dur": 0.100
+    ,
+    "args": {
+      "CallFrom": "torch/autograd/profiler.py:934", "Ev Idx": 155, "Python id": 143, "Python parent id": 22
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/autograd/profiler.py(941): __enter__",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567558.994,
+    "dur": 224.700
+    ,
+    "args": {
+      "CallFrom": "torch_profile.py:13", "Ev Idx": 156, "Python id": 144, "Python parent id": 1
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/_ops.py(1338): __call__",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567564.994,
+    "dur": 213.900
+    ,
+    "args": {
+      "CallFrom": "torch/autograd/profiler.py:942", "Ev Idx": 157, "Python id": 145, "Python parent id": 144
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method _record_function_enter_new of pybind11_builtins.pybind11_detail_function_record_v1_msvc_md_mscver19 object at 0x0000023134871090>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567568.894,
+    "dur": 209.900
+    ,
+    "args": {
+      "CallFrom": "torch/_ops.py:1350", "Ev Idx": 158, "Python id": 146, "Python parent id": 145
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/_jit_internal.py(104): is_scripting",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567783.094,
+    "dur": 0.200
+    ,
+    "args": {
+      "CallFrom": "torch/autograd/profiler.py:949", "Ev Idx": 159, "Python id": 147, "Python parent id": 144
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method randn of type object at 0x00007FF9DF457960>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964567786.994,
+    "dur": 4049.201
+    ,
+    "args": {
+      "CallFrom": "torch_profile.py:14", "Ev Idx": 160, "Python id": 148, "Python parent id": 1
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method randn of type object at 0x00007FF9DF457960>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964571839.895,
+    "dur": 4313.100
+    ,
+    "args": {
+      "CallFrom": "torch_profile.py:15", "Ev Idx": 161, "Python id": 149, "Python parent id": 1
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method matmul of type object at 0x00007FF9DF457960>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964576169.695,
+    "dur": 64277.712
+    ,
+    "args": {
+      "CallFrom": "torch_profile.py:16", "Ev Idx": 162, "Python id": 150, "Python parent id": 1
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/autograd/profiler.py(955): __exit__",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964640465.207,
+    "dur": 163.900
+    ,
+    "args": {
+      "CallFrom": "torch_profile.py:13", "Ev Idx": 163, "Python id": 151, "Python parent id": 1
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/_jit_internal.py(104): is_scripting",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964640472.207,
+    "dur": 0.400
+    ,
+    "args": {
+      "CallFrom": "torch/autograd/profiler.py:956", "Ev Idx": 164, "Python id": 152, "Python parent id": 151
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/_jit_internal.py(104): is_scripting",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964640476.907,
+    "dur": 0.200
+    ,
+    "args": {
+      "CallFrom": "torch/autograd/profiler.py:972", "Ev Idx": 165, "Python id": 153, "Python parent id": 151
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/_ops.py(1160): __call__",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964640495.707,
+    "dur": 127.300
+    ,
+    "args": {
+      "CallFrom": "torch/autograd/profiler.py:974", "Ev Idx": 166, "Python id": 154, "Python parent id": 151
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/_ops.py(1225): _must_dispatch_in_python",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964640500.007,
+    "dur": 30.700
+    ,
+    "args": {
+      "CallFrom": "torch/_ops.py:1161", "Ev Idx": 167, "Python id": 155, "Python parent id": 154
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function any>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964640509.507,
+    "dur": 19.600
+    ,
+    "args": {
+      "CallFrom": "torch/_ops.py:1226", "Ev Idx": 168, "Python id": 156, "Python parent id": 155
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/_ops.py(1226): <genexpr>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964640512.107,
+    "dur": 14.300
+    ,
+    "args": {
+      "CallFrom": "torch/_ops.py:1226", "Ev Idx": 169, "Python id": 157, "Python parent id": 156
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/_ops.py(1211): _contains_fake_script_object",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964640515.507,
+    "dur": 10.600
+    ,
+    "args": {
+      "CallFrom": "torch/_ops.py:1226", "Ev Idx": 170, "Python id": 158, "Python parent id": 157
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function isinstance>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964640518.807,
+    "dur": 2.600
+    ,
+    "args": {
+      "CallFrom": "torch/_ops.py:1216", "Ev Idx": 171, "Python id": 159, "Python parent id": 158
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function isinstance>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964640523.407,
+    "dur": 0.400
+    ,
+    "args": {
+      "CallFrom": "torch/_ops.py:1218", "Ev Idx": 172, "Python id": 160, "Python parent id": 158
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function isinstance>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964640525.507,
+    "dur": 0.300
+    ,
+    "args": {
+      "CallFrom": "torch/_ops.py:1220", "Ev Idx": 173, "Python id": 161, "Python parent id": 158
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/_ops.py(1226): <genexpr>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964640527.207,
+    "dur": 0.700
+    ,
+    "args": {
+      "CallFrom": "torch/_ops.py:1226", "Ev Idx": 174, "Python id": 162, "Python parent id": 156
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method  of pybind11_builtins.pybind11_detail_function_record_v1_msvc_md_mscver19 object at 0x0000023134871190>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964640538.807,
+    "dur": 83.900
+    ,
+    "args": {
+      "CallFrom": "torch/_ops.py:1166", "Ev Idx": 175, "Python id": 163, "Python parent id": 154
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method __exit__ of torch._C.DisableTorchFunctionSubclass object at 0x000002313A8AAA30>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964640628.007,
+    "dur": 0.800
+    ,
+    "args": {
+      "CallFrom": "torch/autograd/profiler.py:973", "Ev Idx": 176, "Python id": 164, "Python parent id": 151
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/autograd/profiler.py(927): __init__",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964640645.807,
+    "dur": 11.800
+    ,
+    "args": {
+      "CallFrom": "torch_profile.py:18", "Ev Idx": 177, "Python id": 165, "Python parent id": 1
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "typing.py(392): inner",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964640651.307,
+    "dur": 3.600
+    ,
+    "args": {
+      "CallFrom": "torch/autograd/profiler.py:936", "Ev Idx": 178, "Python id": 166, "Python parent id": 165
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/jit/__init__.py(129): annotate",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964640656.607,
+    "dur": 0.100
+    ,
+    "args": {
+      "CallFrom": "torch/autograd/profiler.py:934", "Ev Idx": 179, "Python id": 167, "Python parent id": 165
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/autograd/profiler.py(941): __enter__",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964640659.907,
+    "dur": 39.400
+    ,
+    "args": {
+      "CallFrom": "torch_profile.py:18", "Ev Idx": 180, "Python id": 168, "Python parent id": 1
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/_ops.py(1338): __call__",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964640663.107,
+    "dur": 33.400
+    ,
+    "args": {
+      "CallFrom": "torch/autograd/profiler.py:942", "Ev Idx": 181, "Python id": 169, "Python parent id": 168
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method _record_function_enter_new of pybind11_builtins.pybind11_detail_function_record_v1_msvc_md_mscver19 object at 0x0000023134871090>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964640664.207,
+    "dur": 32.200
+    ,
+    "args": {
+      "CallFrom": "torch/_ops.py:1350", "Ev Idx": 182, "Python id": 170, "Python parent id": 169
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/_jit_internal.py(104): is_scripting",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964640698.507,
+    "dur": 0.200
+    ,
+    "args": {
+      "CallFrom": "torch/autograd/profiler.py:949", "Ev Idx": 183, "Python id": 171, "Python parent id": 168
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function sleep>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327964640703.207,
+    "dur": 500548.086
+    ,
+    "args": {
+      "CallFrom": "torch_profile.py:19", "Ev Idx": 184, "Python id": 172, "Python parent id": 1
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/autograd/profiler.py(955): __exit__",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327965141260.993,
+    "dur": 82.300
+    ,
+    "args": {
+      "CallFrom": "torch_profile.py:18", "Ev Idx": 185, "Python id": 173, "Python parent id": 1
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/_jit_internal.py(104): is_scripting",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327965141268.693,
+    "dur": 0.100
+    ,
+    "args": {
+      "CallFrom": "torch/autograd/profiler.py:956", "Ev Idx": 186, "Python id": 174, "Python parent id": 173
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/_jit_internal.py(104): is_scripting",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327965141271.993,
+    "dur": 0.100
+    ,
+    "args": {
+      "CallFrom": "torch/autograd/profiler.py:972", "Ev Idx": 187, "Python id": 175, "Python parent id": 173
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/_ops.py(1160): __call__",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327965141286.593,
+    "dur": 54.700
+    ,
+    "args": {
+      "CallFrom": "torch/autograd/profiler.py:974", "Ev Idx": 188, "Python id": 176, "Python parent id": 173
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/_ops.py(1225): _must_dispatch_in_python",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327965141288.193,
+    "dur": 16.900
+    ,
+    "args": {
+      "CallFrom": "torch/_ops.py:1161", "Ev Idx": 189, "Python id": 177, "Python parent id": 176
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function any>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327965141291.893,
+    "dur": 11.900
+    ,
+    "args": {
+      "CallFrom": "torch/_ops.py:1226", "Ev Idx": 190, "Python id": 178, "Python parent id": 177
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/_ops.py(1226): <genexpr>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327965141293.093,
+    "dur": 9.000
+    ,
+    "args": {
+      "CallFrom": "torch/_ops.py:1226", "Ev Idx": 191, "Python id": 179, "Python parent id": 178
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/_ops.py(1211): _contains_fake_script_object",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327965141294.493,
+    "dur": 7.400
+    ,
+    "args": {
+      "CallFrom": "torch/_ops.py:1226", "Ev Idx": 192, "Python id": 180, "Python parent id": 179
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function isinstance>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327965141297.693,
+    "dur": 1.400
+    ,
+    "args": {
+      "CallFrom": "torch/_ops.py:1216", "Ev Idx": 193, "Python id": 181, "Python parent id": 180
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function isinstance>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327965141300.393,
+    "dur": 0.200
+    ,
+    "args": {
+      "CallFrom": "torch/_ops.py:1218", "Ev Idx": 194, "Python id": 182, "Python parent id": 180
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function isinstance>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327965141301.493,
+    "dur": 0.200
+    ,
+    "args": {
+      "CallFrom": "torch/_ops.py:1220", "Ev Idx": 195, "Python id": 183, "Python parent id": 180
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/_ops.py(1226): <genexpr>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327965141302.693,
+    "dur": 0.300
+    ,
+    "args": {
+      "CallFrom": "torch/_ops.py:1226", "Ev Idx": 196, "Python id": 184, "Python parent id": 178
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method  of pybind11_builtins.pybind11_detail_function_record_v1_msvc_md_mscver19 object at 0x0000023134871190>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327965141306.993,
+    "dur": 34.000
+    ,
+    "args": {
+      "CallFrom": "torch/_ops.py:1166", "Ev Idx": 197, "Python id": 185, "Python parent id": 176
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method __exit__ of torch._C.DisableTorchFunctionSubclass object at 0x000002313A8AAA30>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327965141342.493,
+    "dur": 0.400
+    ,
+    "args": {
+      "CallFrom": "torch/autograd/profiler.py:973", "Ev Idx": 198, "Python id": 186, "Python parent id": 173
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/profiler/profiler.py(1414): __exit__",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327965141356.993,
+    "dur": 85.507
+    ,
+    "args": {
+      "CallFrom": "torch_profile.py:4", "Ev Idx": 199, "Python id": 187, "Python parent id": 1
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/profiler/profiler.py(1428): stop",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327965141371.193,
+    "dur": 71.307
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:1415", "Ev Idx": 200, "Python id": 188, "Python parent id": 187
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/profiler/profiler.py(1551): _transit_action",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327965141374.393,
+    "dur": 68.107
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:1432", "Ev Idx": 201, "Python id": 189, "Python parent id": 188
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method get of dict object at 0x000002312C84BC40>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327965141376.593,
+    "dur": 9.100
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:1552", "Ev Idx": 202, "Python id": 190, "Python parent id": 189
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "enum.py(1266): __hash__",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327965141381.393,
+    "dur": 2.900
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:1552", "Ev Idx": 203, "Python id": 191, "Python parent id": 190
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function hash>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327965141383.593,
+    "dur": 0.600
+    ,
+    "args": {
+      "CallFrom": "enum.py:1267", "Ev Idx": 204, "Python id": 192, "Python parent id": 191
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/profiler/profiler.py(623): stop_trace",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327965141392.593,
+    "dur": 49.907
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:1555", "Ev Idx": 205, "Python id": 193, "Python parent id": 189
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "torch/autograd/profiler.py(428): __exit__",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327965141398.093,
+    "dur": 44.407
+    ,
+    "args": {
+      "CallFrom": "torch/profiler/profiler.py:635", "Ev Idx": 206, "Python id": 194, "Python parent id": 193
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in function perf_counter_ns>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327965141400.993,
+    "dur": 0.800
+    ,
+    "args": {
+      "CallFrom": "torch/autograd/profiler.py:441", "Ev Idx": 207, "Python id": 195, "Python parent id": 194
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "python_function",
+    "name": "<built-in method _disable_profiler of pybind11_builtins.pybind11_detail_function_record_v1_msvc_md_mscver19 object at 0x00000231330B0C70>",
+    "pid": 16272,
+    "tid": 6800,
+    "ts": 3327965141408.493,
+    "dur": 34.007
+    ,
+    "args": {
+      "CallFrom": "torch/autograd/profiler.py:443", "Ev Idx": 208, "Python id": 196, "Python parent id": 194
+    }
+  },
+  {
+    "ph": "X",
+    "cat": "Trace",
+    "name": "PyTorch Profiler (0)",
+    "pid": "Spans",
+    "tid": "PyTorch Profiler",
+    "ts": 3327964564964.600,
+    "dur": 576477.900
+    ,
+    "args": {
+      "Op count": 0
+    }
+  },
+  {
+    "ph": "M",
+    "name": "process_sort_index",
+    "ts": 3327964564964.600,
+    "pid": "Spans",
+    "tid": 0,
+    "args": {
+      "sort_index": 536870912
+    }
+  },
+  {
+    "ph": "i",
+    
+    "s": "g",
+    "name": "Iteration Start: PyTorch Profiler",
+    "pid": "Traces",
+    "tid": "Trace PyTorch Profiler",
+    "ts": 3327964564964.600
+    
+  },
+  {
+    "ph": "i",
+    
+    "s": "g",
+    "name": "Record Window End",
+    "pid": "",
+    "tid": "",
+    "ts": 3327965144338.100
+    
+  }
+  ],"traceName": "cpu_profile.json" }
