@@ -1,6 +1,38 @@
 import torch
 from torch.profiler import record_function
 
+"""
+出现 aten::index 的几种情况 
+使用 Python List 进行索引 y = x[[1, 0, 2]] 
+使用张量进行索引 indices = torch.tensor([2, 0]) y = x[indices]
+使用bool进行索引 y = x[x > 6]
+多维整数索引 
+rows = torch.tensor([0, 2])
+cols = torch.tensor([1, 3])
+y = x[rows, cols]
+切片和索引混用 y = x[:, [0, 2]]
+
+对比项	aten::select	aten::slice	aten::index
+示例	   x[1]	               x[0:2]	x[[2,0]]
+索引类型	单个整数	         范围切片	整数数组、布尔 Mask
+
+
+PyTorch API	   主要 ATen 算子
+x[[1, 0, 2]]	aten::index
+x[torch.tensor([1, 0, 2])]	aten::index
+x[x > 6]	aten::gt、aten::index
+x[:, [0, 2]]	aten::slice、aten::index
+x[[0, 2], [1, 3]]	aten::index
+x[mask]	aten::index
+x[..., indices]	aten::index
+torch.ops.aten.index.Tensor(x, [indices])	aten::index
+x[0]	aten::select
+x[0:2]	aten::slice
+torch.index_select(x, 0, indices)	aten::index_select
+torch.gather(x, 0, indices)	aten::gather
+torch.masked_select(x, mask)	aten::masked_select
+x[indices] = value	aten::index_put_
+"""
 # x = torch.randn(1024, 1024)
 x = torch.tensor([
     [1, 2, 3, 4],

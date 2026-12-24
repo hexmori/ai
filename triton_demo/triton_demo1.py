@@ -8,8 +8,8 @@ def softmax(Y, stride_ym, stride_yn, X, stride_xm, stride_xn, M, N):
     # col indices
     # this specific kernel only works for matrices that
     # have less than BLOCK_SIZE columns
-    BLOCK_SIZE = 1024
-    n = tl.arange(0, BLOCK_SIZE)
+    # BLOCK_SIZE = 1024
+    n = tl.arange(0, 1024)
     # the memory address of all the elements
     # that we want to load can be computed as follows
     X = X + m * stride_xm + n * stride_xn
