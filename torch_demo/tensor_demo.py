@@ -109,6 +109,27 @@ b = a.unsqueeze(0)  # 形状: (1, 2, 3)
 c = a.unsqueeze(1)  # 形状: (2, 1, 3)
 d = a.unsqueeze(2)  # 形状: (2, 3, 1)
 
+tensor_a = torch.tensor([3, 10])  # 2
+tensor_b = torch.tensor([1, 2, 3, 4])  # 4
+#              1 * 2                  4 * 1
+#              3,10                   1,1
+#              3,10                   2,2
+#              3,10                   3,3
+#              3,10                   4,4
+less_tensor = tensor_a.unsqueeze(0) < tensor_b.unsqueeze(1)
+print("less_tensor")
+print(less_tensor)
+
+sum_tensor = tensor_a.unsqueeze(0) + tensor_b.unsqueeze(1)
+print("sum_tensor")
+print(sum_tensor)
+
+where_tensor = torch.where(less_tensor, sum_tensor, -1)
+print("where_tensor")
+print(where_tensor)
+
+# window_sum = window_col.unsq
+
 print("=====================arang:创建等差的张量=====================")
 # 单参数：默认 start=0, step=1
 x = torch.arange(int(5), device="cpu", dtype=torch.int64)
@@ -135,6 +156,10 @@ buf = torch.full(
 )
 print(buf[:bs])
 
+print("=====================numel:number of elements: 获取张量元素个数 =====================")
+x = torch.Tensor([[1, 2, 3], [4, 5, 6]])
+print(f"c {x.numel()}")
+
 print("=====================view改变张量形状=====================")
 # view 和 reshape 都能改变张量形状，核心区别在于：view 强制要求内存兼容、绝不复制数据；
 # reshape 更宽松，能 view 就 view，不能就自动复制一份再变形
@@ -147,6 +172,28 @@ print(x.view(-1, 3))  # ✅ (2, 3)，-1 自动推断为 2
 print(x.view(2, -1))  # ✅ (2, 3)
 print(x.view(2, 3, 1))  # ✅ (2, 3, 1)
 print(x.view(-1))  # ✅ (6)
+
+print("=====================expand 改变张量形状=====================")
+"""
+将张量沿大小为 1 的维度扩展到更大尺寸
+tensor.expand(*sizes)
+传入目标形状（可多个整数，或一个元组/列表）
+只能扩展大小为 1 的维度
+"""
+x = torch.tensor([1, 2, 3])  # 形状 (3,)
+y = x.expand(4, 3)
+print(y.shape)
+print(y)
+
+x = torch.randn(2, 1, 4)
+print(x)
+y = x.expand(2, 5, 4)  # (2, 5, 4)，第 1 维从 1 扩到 5
+print(y)
+
+print("=====================repeat_interleave 重复指定元素=====================")
+x = torch.tensor([1, 2, 3])
+y = x.repeat_interleave(3)  # 每个元素重复三次
+print(y)
 
 print("=====================cat 张量拼接=====================")
 a = torch.tensor([[1, 2], [3, 4]])  # (2, 2)
@@ -226,6 +273,11 @@ z = torch.arange(10)[::2]  # 步长切片
 print(z)
 print(z.is_contiguous())  # False
 print(z.stride())  # (2,)
+"""
+.contiguous() 的作用是：如果张量的内存布局不是连续的，就分配一块新的连续内存，
+把数据按逻辑顺序复制过去；如果已经是连续的，则什么都不做、直接返回自身。
+"""
+print(z.contiguous())
 
 print("=====================维度不同的张量进行相加/相减=====================")
 x = torch.tensor([1, 2, 3, 4, 5])  # shape (2,)
@@ -241,5 +293,29 @@ print(x)
 x = torch.normal(torch.tensor([1.0, 2.0, 3.0]), 0.5)
 print(x)
 
+print("=====================特殊取下标逻辑=====================")
+bs = 2
+req_pool_indices = [0, 1]
+print(req_pool_indices[:bs])
+req_to_token = torch.Tensor([[1, 2, 3, 4, 5, 6], [7, 8, 9, 10, 11, 12]])
+print(req_to_token[req_pool_indices[:bs], 0:5:2])  # 0:5:2代表 从0到5步长为2，取出这些列
+req_to_token[:bs, 2:].fill_(0)
+print(req_to_token)
 
+print("=====================where=====================")
+"""
+最常见的调用方式是 torch.where(condition, input, other)。
+它的逻辑定义非常直接：
+当 condition 对应位置为 True（非零）时，输出该位置的 input 值。
+当 condition 对应位置为 False（零）时，输出该位置的 other 值。
+"""
+req_to_token = torch.Tensor([[1, 2, 3, 4, 5, 6], [7, 8, 9, 10, 11, 12]])
+data1 = torch.full([2, 6], 1)
+data2 = torch.zeros(2, 6)
+condition = req_to_token > 5
+print(condition)
+print(torch.where(condition, data1, data2))
 
+req_to_token = torch.Tensor([[1, 2, 3, 4, 5, 6], [7, 8, 9, 10, 11, 12]])
+page_size = 3
+max_len = 18
